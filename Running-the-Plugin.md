@@ -26,7 +26,7 @@ unzip Ada-IntelliJ-master.zip
 cd Ada-IntelliJ-master
 ```
 
-2. Run the gradle wrapper script with the task `runIde`:
+2. Run the gradle wrapper script with task `runIde`:
 
 ```
 # Linux/macOS
@@ -47,7 +47,7 @@ This method requires building the project with gradle before installing it to an
 
 1. Start with step 1 from method [Using Gradle (recommended)](#using-gradle-recommended)
 
-2. Run the gradle wrapper script with the task `buildPlugin`:
+2. Run the gradle wrapper script with task `buildPlugin`:
 
 ```
 # Linux/macOS
